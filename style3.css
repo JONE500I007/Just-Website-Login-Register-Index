@@ -1,0 +1,957 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans Thai", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200px;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+}
+
+/* ฟอนต์สำหรับภาษาอังกฤษ 
+body {
+    font-family: 'Poppins', sans-serif;
+}
+*/
+
+body {
+    background: url("image/backgurop.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 110vh;
+    background: rgba(39, 39, 39, 0.4);
+}
+
+.nav {
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    /*Man...*/
+    width: 100.8%;
+    height: 100px;
+    line-height: 100px;
+    background: linear-gradient(rgba(39, 39, 39, 0.6), transparent);
+    z-index: 100;
+}
+/*the Scroll mouse down*/
+/*
+.nav {
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav-hidden {
+    transform: translateY(-100%);
+}
+*/
+
+/*the Scroll mouse down2*/
+.nav-scrolled {
+    background: rgba(39, 39, 39, 0.9);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    transition: background 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.nav {
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.nav-menu ul{
+    display: flex;
+    /*Man...*/
+    margin-left: -15px;
+    font-size: 17px;
+}
+
+.nav-menu ul li {
+    list-style-type: none;
+}
+
+.nav-menu ul li .link{
+    text-decoration: none;
+    font-weight: 500;
+    color: #fff;
+    padding-bottom: 15px;
+    margin: 0 25px;
+}
+/*
+.link:hover, .active {
+    border-bottom: 2px solid #fff;
+    transition: 0.2s ease;
+}
+*/
+
+/*AAA LIN E*/
+.link {
+    text-decoration: none;
+    color: #fff;
+    display: inline-block;
+    box-sizing: border-box;
+    cursor: pointer;
+    position: relative;
+    margin-right: 7px;
+    margin-left: 15px;
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 40px;
+    left: 50%;
+    background-color: #fff;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.link.active::after,
+.link:hover::after {
+    width: 100%;
+}
+
+.link.active {
+    color: #fff;
+}
+
+.link:hover {
+    color: #fff;
+    transition: 0.2s ease;
+}
+
+
+.nav-button .btn {
+    width: 130px;
+    height: 40px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.4);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.btn.vb11 {
+    visibility: hidden;
+}
+.btn .white-btn .vb11 {
+    visibility: hidden;
+}
+.btn.bv12 {
+    visibility: hidden;
+}
+
+.btn.white-btn {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.btn.btn.white-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.nav-menu-btn {
+    display: none;
+}
+/*
+.form-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #fff;
+    width: 512px;
+    height: 420px;
+    overflow: hidden;
+    z-index: 1;
+/*
+    background: rgba(110, 110, 110, 0.3);
+    backdrop-filter: blur(30px);
+    border-radius: 10px;
+
+}
+*/
+
+.input-box {
+    z-index: 2;
+}
+input.input-field, .submit {
+    z-index: 2;
+}
+
+.top span {
+    color: #fff;
+    font-size: small;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.top span a {
+    font-weight:  500;
+    color: #fff;
+    margin-left: 5px;
+}
+
+header {
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px 0 30px 0;
+}
+
+.two-forms {
+    display: flex;
+    gap: 10px;
+}
+
+.input-field {
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    height: 50px;
+    width: 100%;
+    padding: 0 10px 0 45px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.2s ease;
+/*  margin-bottom: -15px;
+    */
+}
+
+.input-field.pass1 {
+    padding: 0 45px 0 45px;
+}
+
+.input-field:hover, .input-field:focus {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+::-webkit-input-placeholder {
+    color: #fff;
+}
+
+.input-box i{
+    position: relative;
+    top: -35px;
+    left: 17px;
+    color: #fff;
+}
+
+.input-box i.hide-icon{
+    right: -445px;
+    left: auto;
+    cursor: pointer;
+}
+
+.hide-icontt {
+    position: relative;
+    top: -35px;
+    left: 17px;
+    color: #fff;
+}
+
+.hide-icontt {
+    right: -910px;
+    left: auto;
+    cursor: pointer;
+}
+
+.submit {
+    font-size: 15px;
+    font-weight: 500;
+    color: black;
+    height: 45px;
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.submit:hover {
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow: 1px 5px 7px 1px rgba(0, 0, 0, 0.2);
+}
+
+.two-col {
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    font-size: small;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.two-col .one{
+    display: flex;
+    gap: 5px;
+
+}
+
+.two label a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.two label a:hover{
+    text-decoration: underline;
+}
+
+#TottBox {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 20px;
+    z-index: 5;
+    position: fixed;
+}
+
+.tottss {
+    border-radius: 12px;
+    border-left: 7px solid #029602;
+    width: 400px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.5);
+    font-weight: 500;
+    margin: 15px 0;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+    animation: movemoveleftt 0.5s ease-in-out forwards;
+    z-index: 5;
+}
+
+@keyframes movemoveleftt {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+.tottss.dahide {
+    animation: moverightt 0.5s ease forwards;
+}
+
+@keyframes moverightt {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(110%);
+    }
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+}
+
+.message .textt {
+    font-weight: 400;
+}
+
+.message .textt.title {
+    font-weight: 600;
+}
+
+/*
+.message .textt.title.nnn {
+    line-height: 0.7;
+}
+.message .textt.subtitle.nnn {
+    margin-top: 2px;
+}
+*/
+
+.tottss i {
+    margin: 0 20px;
+    font-size: 35px;
+}
+.tottss i {
+    color: #008000;
+}
+
+.tottss.emailnot i {
+    color: #ff0000;
+}
+.tottss.emailnot {
+    border-left: 7px solid #ff0000;
+}
+
+.tottss.passnot i {
+    color: #ff0000;
+}
+.tottss.passnot {
+    border-left: 7px solid #ff0000;
+}
+
+.tottss.all i {
+    color: #ff0000;
+}
+.tottss.all {
+    border-left: 7px solid #ff0000;
+}
+
+.tottss.enteryouname i {
+    color: #ffa500;
+}
+.tottss.enteryouname {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.emailvalid i {
+    color: #ffa500;
+}
+.tottss.emailvalid {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.enterpass i {
+    color: #ffa500;
+}
+.tottss.enterpass {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.password44 i {
+    color: #ffa500;
+}
+.tottss.password44 {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.emailexists i {
+    color: #ffa500;
+}
+.tottss.emailexists {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.emailemem i {
+    color: #ffa500;
+}
+.tottss.emailemem {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.mobaalllogin i {
+    color: #ffa500;
+}
+.tottss.mobaalllogin {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.mobaemorpass i {
+    color: #ff0000;
+}
+.tottss.mobaemorpass {
+    border-left: 7px solid #ff0000;
+}
+
+.tottss.criticalerror i {
+    color: #ff0000;
+}
+.tottss.criticalerror {
+    border-left: 7px solid #ff0000;
+}
+
+.tottss.currentpassword i {
+    color: #ffa500;
+}
+.tottss.currentpassword {
+    border-left: 7px solid #ffa500;
+}
+
+.tottss.passupdate i {
+    color: #008000;
+}
+.tottss.passupdate {
+    border-left: 7px solid #008000;
+}
+
+.tottss .closee {
+    font-size: 17px;
+    position: absolute;
+    top: 2px;
+    right: -16px;
+    padding: 5px;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.tottss i.closee {
+    color: black;
+}
+
+.tottss::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 5px;
+    background: green;
+    animation: anim 5s linear forwards;
+}
+
+@keyframes anim {
+    100% {
+        width: 0;
+    }
+}
+
+.tottss.emailnot::after {
+    background: #ff0000;
+}
+.tottss.passnot::after {
+    background: #ff0000;
+}
+.tottss.all::after {
+    background: #ff0000;
+}
+.tottss.enteryouname::after {
+    background: #ffa500;
+}
+.tottss.emailvalid::after {
+    background: #ffa500;
+}
+.tottss.enterpass::after {
+    background: #ffa500;
+}
+.tottss.password44::after {
+    background: #ffa500;
+}
+.tottss.emailexists::after {
+    background: #ffa500;
+}
+.tottss.emailemem::after {
+    background: #ffa500;
+}
+.tottss.mobaalllogin::after {
+    background: #ffa500;
+}
+.tottss.mobaemorpass::after {
+    background: #ff0000;
+}
+.tottss.criticalerror::after {
+    background: #ff0000;
+}
+.tottss.currentpassword::after {
+    background: #ffa500;
+}
+.tottss.passupdate::after {
+    background: #008000;
+}
+
+/*
+.error-message {
+    color: #ff0000;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-left: 15px;
+}
+*/
+
+.two-forms22 {
+    display: flex;
+    gap: 20px;
+}
+.someob-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-basis: 0%;
+}
+.dalabel.choose {
+    margin-bottom: 5px;
+}
+.dalabel.ffll {
+    margin-bottom: 5px;
+}
+/*
+.someob-wrapper select {
+    width: 100%;
+    box-sizing: border-box;
+}
+*/
+
+/* FUCKING EDIT FORM!*/
+.JustFomr{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 150px;
+    padding-bottom: 70px;
+}
+
+.form-box22 {
+    max-width: 1000px;
+    width: 1000px;
+    margin: 0 auto;
+    min-height: 800px;
+/*    background-color: #fff;
+*/
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+
+    background: rgba(110, 110, 110, 0.3);
+    backdrop-filter: blur(30px);
+    border-radius: 15px;
+}
+
+
+/*da line*/
+.aavv {
+    margin-bottom: 20px;
+    border-bottom: 3px solid #e0e0e0;
+    padding-bottom: 0px;
+    z-index: 2;
+}
+
+.aavv .butting {
+    text-decoration: none;
+    color: #fff;
+    margin-right: 7px;
+    margin-left: 15px;
+    padding: 10px 0;
+    display: inline-block;
+    font-weight: 500;
+    font-size: 20px;
+    box-sizing: border-box;
+    cursor: pointer;
+    position: relative;
+}
+
+
+.aavv .butting.active22 {
+    color: #007bff;
+/*
+    border-bottom: 7px solid #007bff;
+    margin-bottom: 0;
+    z-index: 4;
+*/
+}
+
+
+.aavv .butting::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: -3px;
+    left: 50%;
+    background-color: #007bff;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.aavv .butting.active22::after,
+.aavv .butting:hover::after {
+    width: 100%;
+}
+
+/*
+.butting.active22 {
+    color: #007bff;
+    border-bottom: 3px solid #007bff;
+}
+*/
+
+.aavv .butting:hover {
+    color: #007bff;
+    transition: 0.2s ease;
+}
+
+
+.form-group22 {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+}
+
+.dalabel {
+    display: block;
+    margin-bottom: 5px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.justinput[type="text"],
+.justinput[type="tel"],
+.justinput[type="email"],
+.justinput[type="password"],
+.justarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid rgb(148, 148, 148);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    transition: 0.2s;
+    color: #fff;
+    font-size: 17px;
+
+    resize: vertical;
+    transition: none;
+/*    min-height: 100px;
+resize: both;
+    */
+}
+
+.justinput[readonly] {
+    background-color: #f0f0f0;
+    color: #666;
+
+    border: 1px solid #ddd;
+    cursor: not-allowed;
+}
+
+.justinput[readonly]:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.justarea:focus,
+.justinput:focus,
+.someob + .justinput:focus {
+    outline-color: #6b6b6b88;
+    background: rgba(255, 255, 255, 0.25);
+    transition: outline-color 0.2s, background 0.2s;
+}
+
+.justinput.someob.choose {
+    width: 100%;
+    padding: 10px;
+    border: 0px;
+    border-radius: 5px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+.justinput.someob.choose:focus {
+    background: rgba(172, 172, 172, 0.5);
+    color: #424242;
+    outline-color: #6b6b6b88;
+}
+
+.profile-image22 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.profileImg22 {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 0%;
+}
+
+.profileImg22.over11 {
+    border-radius: 50%;
+}
+
+.profileImg22.over11.im1122 {
+    border-radius: 0%;
+    width: 100%;
+    height: 100%;
+}
+
+.button22 {
+    color: #fff;
+    width: 130px;
+    height: 45px;
+    font-weight: 500;
+    font-size: 15px;
+    background: rgba(0, 123, 255);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.button22.loadd {
+    margin: 0 5px;
+}
+
+.button22:hover {
+    background: rgba(0, 86, 179);
+}
+
+/* FUCKING EDIT OVERVIEW!*/
+
+.overview11 {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.hh22 {
+    color: #0066cc;
+    border-bottom: 2px solid #cccccc;
+    padding-bottom: 5px;
+    font-size: 25px;
+    margin-bottom: 20px;
+    
+}
+.hh22.ss22 {
+    padding-top: 50px;
+}
+.hh22.ss22.sss444 {
+    color: #e7e7e7;
+    margin-top: -100px;
+}
+
+.hh44{
+    padding-bottom: 50px;
+}
+
+.profile-item1 {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.somelabel1 {
+    width: 120px;
+    color: #dadada;
+    font-weight: bold;
+}
+
+.value12 {
+    flex-grow: 1;
+    padding-left: 30px;
+}
+
+@media only screen and (max-width: 786px) {
+    .nav-button {
+        display: none;
+    }
+    .nav-menu.responsive {
+        top: 100px;
+    }
+    .nav-menu {
+        position: absolute;
+        top: 800px;
+        display: flex;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.2);
+        width: 100%;
+        height: 90vh;
+        backdrop-filter: blur(20px);
+        transition: 0.3s;
+    }
+    .nav-menu ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-menu-btn {
+        display: block;
+    }
+    .nav-menu-btn i {
+        font-size: 25px;
+        color: #fff;
+        padding: 10px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .nav-menu-btn i:hover {
+        background: rgba(255, 255, 255, 0.15);
+    }
+    .tottss {
+        width: 100%;
+        margin: 0px auto;
+    }
+    #TottBox {
+        left: 0;
+        right: 0;
+        bottom: 0px;
+    }
+    .tottss .closee {
+        font-size: 47px;
+        position: absolute;
+        top: auto;
+        right: -10px;
+        padding: 5px;
+        cursor: pointer;
+        opacity: 0.7;
+    }
+    .aavv .butting {
+        font-weight: 400;
+        font-size: 18px;
+    }
+    .form-box22 {
+        max-width: 1000px;
+        width: 540px;
+        margin: 0 auto;
+        min-height: 540px;
+    }
+    .imforch.ww22 {
+        right: 160px !important;
+    }
+    .imforch.ss11 {
+        right: 160px !important;
+    }
+}
+
+@media only screen and (max-width: 540px) {
+    .wrapper {
+        min-height: 100vh;
+    }
+    .form-box {
+        width: 100%;
+        height: 500px;
+    }
+    .register-container, .login-container {
+        width: 100%;
+        padding: 0 20px;
+    }
+    .register-container .two-forms {
+        flex-direction: column;
+        gap: 0;
+    }
+    .hide-icontt {
+        right: -390px;
+        left: auto;
+        cursor: pointer;
+    }
+}
